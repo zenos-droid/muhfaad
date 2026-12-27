@@ -1,0 +1,9 @@
+import { useState } from 'react';
+import { ArrowDown, ArrowUpRight, ChevronLeft, ChevronRight } from 'lucide-react';
+import { artist } from '../data/artist';
+const slides = [
+  { label: 'INDEPENDENT ARTIST CONCEPT · INDIA', caption: artist.intro, art: 'art-cobalt', stamp: 'MF\n01' },
+  { label: 'SELECTED RELEASE · PABLO', caption: 'A catalogue cut from Muhfaad’s public Spotify artist page. Press play and follow the trail.', art: 'art-red', stamp: 'MF\n02' },
+  { label: 'OFFICIAL VIDEO · MAHARAJ', caption: 'Watch the official Maharaj video and explore the credits listed by its publisher.', art: 'art-ochre', stamp: 'MF\n03' },
+];
+export function HeroSlider() { const [active, setActive] = useState(0); const slide = slides[active]; const step = (direction: number) => setActive((active + direction + slides.length) % slides.length); return <section id="home" className="hero"><div className="hero-grid"/><div className={`hero-art ${slide.art}`} data-parallax><div className="hero-disc"/><span className="art-stamp">{slide.stamp.split('\n')[0]}<br/>{slide.stamp.split('\n')[1]}</span></div><div className="hero-copy"><p className="eyebrow"><i/> {slide.label}</p><h1>{artist.name}<span>.</span></h1><div className="hero-bottom"><p>{slide.caption}</p><a className="circle-link" href="https://open.spotify.com/artist/5pqZ05b1zkz3er6iz4d4qr" target="_blank" rel="noreferrer" aria-label="Open Muhfaad on Spotify"><ArrowUpRight/></a></div></div><div className="hero-controls"><button onClick={() => step(-1)} aria-label="Previous slide"><ChevronLeft size={16}/></button><div className="hero-index"><b>0{active + 1}</b><span>/</span> 03</div><button onClick={() => step(1)} aria-label="Next slide"><ChevronRight size={16}/></button></div><a className="scroll-cue" href="#intro"><ArrowDown size={15}/> Scroll to explore</a><p className="hero-side">HINDI HIP HOP — NEW DELHI</p></section>; }

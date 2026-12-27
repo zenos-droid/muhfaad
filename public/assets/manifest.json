@@ -1,0 +1,49 @@
+{
+  "assets": [
+    { "file": "artist/spotify-portrait.jpg", "source": "https://open.spotify.com/artist/5pqZ05b1zkz3er6iz4d4qr", "assetSource": "https://i.scdn.co/image/ab6761610000e5eb38e0c6b8544342bd41ae9b5c", "attribution": "Spotify artist profile image", "rights": "Publicly displayed profile image. Rights remain with the photographer or rightsholder; no license for reuse was verified." },
+    { "file": "artist/backstage.webp", "source": "https://starclinch.com/muhfaad", "assetSource": "https://cdn.starclinch.in/artist/muhfaad/muhfaad-3.jpg?flop=false&format=webp&quality=75&width=1920", "attribution": "StarClinch artist page", "rights": "Publicly displayed photograph. Rights remain with the rightsholder; no license for reuse was verified." },
+    { "file": "artist/studio.webp", "source": "https://starclinch.com/muhfaad", "assetSource": "https://cdn.starclinch.in/artist/muhfaad/muhfaad-4.jpg?flop=false&format=webp&quality=75&width=1920", "attribution": "StarClinch artist page", "rights": "Publicly displayed photograph. Rights remain with the rightsholder; no license for reuse was verified." },
+    { "file": "artist/portrait.jpg", "source": "https://starclinch.com/muhfaad", "assetSource": "https://artistsimages.b-cdn.net/muhfaad/muhfaad-1.jpg", "attribution": "StarClinch artist page", "rights": "Publicly displayed photograph. Rights remain with the rightsholder; no license for reuse was verified." },
+    { "file": "artist/performance.jpg", "source": "https://www.jagran.com/delhi/new-delhi-city-ncr-read-more-about-a-famous-artist-muhfaad-now-he-is-most-versatile-rapper-in-india-jagran-special-20694906.html", "assetSource": "https://www.jagranimages.com/images/newimg/articleimage/gaurav%284%29.jpg", "attribution": "Dainik Jagran article image", "rights": "Publicly displayed editorial photograph. Rights remain with the rightsholder; no license for reuse was verified." },
+    {
+      "file": "videos/nateejay.jpg",
+      "source": "https://www.youtube.com/watch?v=R3rKV2y2RaQ",
+      "assetSource": "https://i.ytimg.com/vi/R3rKV2y2RaQ/maxresdefault.jpg",
+      "attribution": "Be a Muhfaad! official artist channel",
+      "rights": "Thumbnail from official public upload; copyright remains with the uploader/rightsholder. Used in this unofficial concept; no ownership claimed."
+    },
+    {
+      "file": "videos/bulbul.jpg",
+      "source": "https://www.youtube.com/watch?v=D4d6_Nmyar8",
+      "assetSource": "https://i.ytimg.com/vi/D4d6_Nmyar8/maxresdefault.jpg",
+      "attribution": "Be a Muhfaad! official artist channel",
+      "rights": "Thumbnail from official public upload; copyright remains with the uploader/rightsholder. Used in this unofficial concept; no ownership claimed."
+    },
+    {
+      "file": "videos/ambaran.jpg",
+      "source": "https://www.youtube.com/watch?v=xJI0yH7wzSI",
+      "assetSource": "https://i.ytimg.com/vi/xJI0yH7wzSI/maxresdefault.jpg",
+      "attribution": "Be a Muhfaad! official artist channel",
+      "rights": "Thumbnail from official public upload; copyright remains with the uploader/rightsholder. Used in this unofficial concept; no ownership claimed."
+    },
+    {
+      "file": "videos/maharaj.jpg",
+      "source": "https://www.youtube.com/watch?v=si5qfyeO1pY",
+      "assetSource": "https://i.ytimg.com/vi/si5qfyeO1pY/maxresdefault.jpg",
+      "attribution": "Innovura Entertainment verified upload",
+      "rights": "Thumbnail from official public upload; copyright remains with the uploader/rightsholder. Used in this unofficial concept; no ownership claimed."
+    }
+  ],
+  "notes": [
+    "Artist photographs and video thumbnails are stored locally. Attribution and source URLs are listed above.",
+    "Reuse rights for the public photographs have not been verified. Check with the rightsholders before publishing.",
+    "No merchandise imagery is included.",
+    "The Spotify artist iframe and YouTube video embeds load from the respective official platforms; playback remains subject to platform availability and terms."
+  ],
+  "sources": {
+    "spotifyArtist": "https://open.spotify.com/artist/5pqZ05b1zkz3er6iz4d4qr",
+    "youtubeChannel": "https://www.youtube.com/@BeaMuhfaad",
+    "maharajVideoAndCredits": "https://www.youtube.com/watch?v=si5qfyeO1pY",
+    "sorryNotSorryAudioAndCredits": "https://www.youtube.com/watch?v=og1-s4NmFZc"
+  }
+}
